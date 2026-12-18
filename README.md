@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/eduardolemoscosta?tab=repositories"><img src="./assets/repos.svg" width="225" alt="Repositórios"></a>&nbsp;&nbsp;
   <a href="https://eduardolemoscosta.github.io/eduardo-ifrn.github.io/"><img src="./assets/guia.svg" width="225" alt="Guia de Django"></a>&nbsp;&nbsp;
-  <a href="mailto:eduardolemoscosta123@gmail.com"><img src="./assets/email.svg" width="225" alt="E-mail de Eduardo"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=eduardolemoscosta123%40gmail.com"><img src="./assets/email.svg" width="225" alt="Escrever para Eduardo no Gmail"></a>
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@
 2. **Plantios.** O sistema usa a data de plantio e a duração do ciclo da cultura para estimar a colheita.
 3. **Irrigação.** Cada registro guarda a duração e o volume de água aplicado naquele plantio.
 
-[Ver o código do SoloSync](https://github.com/eduardolemoscosta/SoloSync) · [Falar comigo por e-mail](mailto:eduardolemoscosta123@gmail.com)
+[Ver o código do SoloSync](https://github.com/eduardolemoscosta/SoloSync) · [Escrever no Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=eduardolemoscosta123%40gmail.com) · eduardolemoscosta123@gmail.com
 
 </details>
 
