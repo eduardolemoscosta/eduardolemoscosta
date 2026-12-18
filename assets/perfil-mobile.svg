@@ -1,44 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="350" viewBox="0 0 480 350" role="img" aria-labelledby="title">
 <title id="title">Eduardo · Estudante de Informática para Internet</title>
 <defs>
-  <linearGradient id="base" x2="100%" y2="90%"><stop stop-color="#0d0c12"/><stop offset="1" stop-color="#17121c"/></linearGradient>
-  <linearGradient id="flare"><stop stop-color="#ff7135"/><stop offset="1" stop-color="#d40a62"/></linearGradient>
-  <linearGradient id="sun" x2="0%" y2="100%"><stop stop-color="#f9c35b"/><stop offset=".5" stop-color="#f46a35"/><stop offset="1" stop-color="#bb164e"/></linearGradient>
+  <linearGradient id="base" x2="20%" y2="100%"><stop stop-color="#d2efff"/><stop offset=".58" stop-color="#8fd6ff"/><stop offset="1" stop-color="#127ee1"/></linearGradient>
+  <linearGradient id="flare"><stop stop-color="#0866d3"/><stop offset="1" stop-color="#54cbff"/></linearGradient>
   <clipPath id="frame"><rect width="100%" height="100%" rx="18"/></clipPath>
   <style>
-    text {font-family:Arial,'Liberation Sans',sans-serif;fill:#f4efee}
+    text {font-family:Arial,'Liberation Sans',sans-serif;fill:#082949}
     .mono {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
     .bold {font-family:'Arial Black','DejaVu Sans',Arial,sans-serif;font-weight:900}
   </style>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="100%" height="100%" fill="url(#base)"/>
-<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" opacity=".045"/></pattern></defs>
-<rect x="0" y="0" width="480" height="350" rx="0" fill="url(#grid)" stroke="none" stroke-width="1"/>
 <rect x="0" y="0" width="480" height="5" rx="0" fill="url(#flare)" stroke="none" stroke-width="1"/>
-<g transform="translate(375 292) scale(0.7568)">
-<circle cx="0" cy="0" r="195" fill="#f8792d16"/>
-<circle r="145" fill="none" stroke="#f4ad4844" stroke-width="1.5" stroke-dasharray="6 6"/><circle r="102" fill="none" stroke="#fa693950" stroke-width="1.4"/>
-<circle cx="0" cy="0" r="74" fill="url(#sun)"/>
-<circle cx="95" cy="-154" r="2" fill="#ffe2b387"/>
-<circle cx="53" cy="-123" r="1.9" fill="#ffe2b387"/>
-<circle cx="122" cy="-96" r="2.1" fill="#ffe2b387"/>
-<circle cx="99" cy="-58" r="1.7" fill="#ffe2b387"/>
-<circle cx="134" cy="-26" r="2.2" fill="#ffe2b387"/>
-<circle cx="-108" cy="-98" r="1.6" fill="#ffe2b387"/>
-</g>
-<rect x="26" y="31" width="165" height="31" rx="16" fill="#1b1723" stroke="#342b3f" stroke-width="1"/>
-<circle cx="46" cy="46.5" r="4.5" fill="#78d98e"/>
-<text x="116.5" y="51.5" class="mono" font-size="13" style="fill:#f7e8c7" font-weight="700" letter-spacing="0.15" text-anchor="middle">&gt; edu.profile</text>
-<rect x="291" y="31" width="163" height="31" rx="16" fill="#1b1723" stroke="#342b3f" stroke-width="1"/>
-<circle cx="311" cy="46.5" r="4.5" fill="#ffca5f"/>
-<text x="380.5" y="51.5" class="mono" font-size="13" style="fill:#f7e8c7" font-weight="700" letter-spacing="0.15" text-anchor="middle">ESTUDANTE</text>
-<text x="26" y="125" class="bold" font-size="37" style="fill:#f7e8c7" font-weight="900" letter-spacing="-1.6" text-anchor="start">OLÁ, SOU EDUARDO</text>
+<defs>
+  <g id="cumulus" stroke-linejoin="round">
+    <path fill="#fff9ea" stroke="#275989" stroke-width="1.4" d="M0 113Q11 105 22 106Q27 97 41 98Q43 86 60 84Q61 72 75 72Q82 52 108 55Q113 40 130 43Q131 32 145 29Q151 11 166 12Q183 -7 210 4Q231 3 242 29Q260 22 271 35Q298 26 315 47Q328 45 339 62Q368 57 372 78Q399 72 409 95L440 100V140H0Z"/>
+    <path fill="#d2e5ee" d="M13 112Q56 108 59 98Q74 99 80 88Q102 92 117 79Q121 67 138 72Q147 56 169 61Q174 43 191 44Q193 28 218 31Q242 28 248 47Q269 39 273 57Q308 55 313 76Q337 72 344 92Q372 89 374 102Q393 97 410 108L440 110V140H0Z"/>
+    <path fill="#afd4ed" d="M63 132Q100 125 101 119Q119 120 127 109Q150 108 161 99Q168 88 186 91Q193 79 208 80Q214 64 243 68Q265 65 269 82Q292 75 307 101Q322 98 337 115Q371 113 375 133L440 137V140H63Z"/>
+  </g>
+</defs>
+<use href="#cumulus" transform="translate(166 231) scale(1.13 1.13)"/><use href="#cumulus" transform="translate(-82 271) scale(0.7 0.7)"/><use href="#cumulus" transform="translate(549 271) scale(-0.77 0.77)"/><path d="M145 265q10 -6 17 1q2 -10 16 -14M189 247q6 -4 11 0q1 -7 10 -9" fill="none" stroke="#134473" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="26" y="31" width="165" height="31" rx="16" fill="#f5fbff" stroke="#7dbbe7" stroke-width="1"/>
+<circle cx="46" cy="46.5" r="4.5" fill="#006480"/>
+<text x="116.5" y="51.5" class="mono" font-size="13" style="fill:#092f57" font-weight="700" letter-spacing="0.15" text-anchor="middle">&gt; edu.profile</text>
+<rect x="291" y="31" width="163" height="31" rx="16" fill="#f5fbff" stroke="#7dbbe7" stroke-width="1"/>
+<circle cx="311" cy="46.5" r="4.5" fill="#093867"/>
+<text x="380.5" y="51.5" class="mono" font-size="13" style="fill:#092f57" font-weight="700" letter-spacing="0.15" text-anchor="middle">ESTUDANTE</text>
+<text x="26" y="125" class="bold" font-size="37" style="fill:#092f57" font-weight="900" letter-spacing="-1.6" text-anchor="start">OLÁ, SOU EDUARDO</text>
 <rect x="26" y="143" width="346" height="5" rx="2.5" fill="url(#flare)" stroke="none" stroke-width="1"/>
-<text x="26" y="184" class="bold" font-size="23" style="fill:#ffca5f" font-weight="900" letter-spacing="0.1" text-anchor="start">DESENVOLVIMENTO WEB</text>
-<text x="26" y="218" class="mono" font-size="16" style="fill:#f4efee" font-weight="500" letter-spacing="0" text-anchor="start">Python  •  Django  •  HTML  •  CSS  •  JavaScript</text>
-<path d="M0 311 Q111 286 240 309 T480 306 V350 H0Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#0a090ef2"/>
-<path d="M0 311 Q111 286 240 309 T480 306" stroke="url(#flare)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="26" y="184" class="bold" font-size="23" style="fill:#093867" font-weight="900" letter-spacing="0.1" text-anchor="start">DESENVOLVIMENTO WEB</text>
+<text x="26" y="218" class="mono" font-size="16" style="fill:#082949" font-weight="500" letter-spacing="0" text-anchor="start">Python  •  Django  •  HTML  •  CSS  •  JavaScript</text>
+<path d="M0 311 Q111 286 240 309 T480 306 V350 H0Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#1b87d5"/>
+<path d="M0 311 Q111 286 240 309 T480 306" stroke="#e4f9ff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </g>
-<rect x="0.75" y="0.75" width="478.5" height="348.5" rx="18" fill="none" stroke="#342b3f" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="478.5" height="348.5" rx="18" fill="none" stroke="#7dbbe7" stroke-width="1.5"/>
 </svg>
