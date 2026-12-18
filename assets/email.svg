@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="47" viewBox="0 0 225 47" role="img" aria-labelledby="title">
+<title id="title">E-MAIL</title>
+<defs>
+  <linearGradient id="base" x2="100%" y2="90%"><stop stop-color="#0d0c12"/><stop offset="1" stop-color="#17121c"/></linearGradient>
+  <linearGradient id="flare"><stop stop-color="#ff7135"/><stop offset="1" stop-color="#d40a62"/></linearGradient>
+  <linearGradient id="sun" x2="0%" y2="100%"><stop stop-color="#f9c35b"/><stop offset=".5" stop-color="#f46a35"/><stop offset="1" stop-color="#bb164e"/></linearGradient>
+  <clipPath id="frame"><rect width="100%" height="100%" rx="12"/></clipPath>
+  <style>
+    text {font-family:Arial,'Liberation Sans',sans-serif;fill:#f4efee}
+    .mono {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .bold {font-family:'Arial Black','DejaVu Sans',Arial,sans-serif;font-weight:900}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+
+<rect x="1" y="1" width="223" height="45" rx="12" fill="#15121c" stroke="#342b3f" stroke-width="1.5"/>
+<path d="M191 29l10 -10m-9 0h9v9" stroke="#78d98e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="16" y="16" width="21" height="15" rx="3" fill="none" stroke="#78d98e" stroke-width="1.7"/>
+<path d="M17 18l9.5 7 9.5-7" stroke="#78d98e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="49" y="29" class="mono" font-size="14" style="fill:#f7e8c7" font-weight="700" letter-spacing="0.45" text-anchor="start">E-MAIL</text>
+</g></svg>
